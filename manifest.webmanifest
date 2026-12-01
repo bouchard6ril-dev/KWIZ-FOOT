@@ -1,0 +1,15 @@
+{
+  "name": "KWIZ FOOT",
+  "short_name": "KWIZ FOOT",
+  "display": "standalone",
+  "start_url": "./",
+  "theme_color": "#041a43",
+  "background_color": "#041a43",
+  "icons": [
+    {
+      "src": "kwiz-foot-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
